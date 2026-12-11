@@ -11,6 +11,8 @@
 7. BACK UP THE EXISTING 256 KB FLASH
 	- dfu-util -d 0483:df11 -a 0 -s 0x08000000:262144 -U h4-backup.bin
 	- This saves the existing flash contents to h4-backup.bin. Keep this backup somewhere safe.
+8. Keep h4-backup.bin in case you need to restore the previous firmware.
+9. The backup command reads the full 256 KB flash; keep the resulting file safe.
 
 ## 1. GitHub Repository for Batch Files
 
