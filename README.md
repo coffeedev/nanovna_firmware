@@ -36,15 +36,17 @@ Download the appropriate firmware for your NanoVNA model:
 | NanoVNA-H | 2.8" | [NanoVNA.H.v1.2.46.bin](https://github.com/DiSlord/NanoVNA-D/releases/download/v1.2.46/NanoVNA.H.v1.2.46.bin) |
 | NanoVNA-H4 | 4.0" | [NanoVNA.H4.v1.2.46.bin](https://github.com/DiSlord/NanoVNA-D/releases/download/v1.2.46/NanoVNA.H4.v1.2.46.bin) |
 
-## 4. DudeTested DipStick Firmware for NanoVNA-H4
+## 4. DudeTested DipStick Firmware for NanoVNA-H4 - Various Versions
 
-- **Firmware:** [DudeTested DipStick DT-1.09](https://github.com/HamRadioDude/NanoVNA-DipStick/releases)
+- **Releases:** [Releases](https://github.com/HamRadioDude/NanoVNA-DipStick/releases)
+- **Firmware:** [DudeTested DipStick DT-1.09](https://github.com/HamRadioDude/NanoVNA-DipStick/releases/tag/DT-1.09)
 - **Download:** [NanoVNA-H4_DT-1.09.bin](https://github.com/HamRadioDude/NanoVNA-DipStick/releases/download/DT-1.09/NanoVNA-H4_DT-1.09.bin)
 
-## 5. DudeTested DipStick Firmware for NanoVNA-H
+## 5. DudeTested DipStick Firmware for NanoVNA-H - Various Versions
 
 ⚠️ **Warning:** This firmware is experimental. Use it at your own risk.
 
+- **Releases:** [Releases](https://github.com/HamRadioDude/NanoVNA-DipStick/releases)
 - **Firmware:** [DudeTested DipStick Lite 0.11](
 - **Download:** [NanoVNA-H_DipStick-Lite-0.11.bin](https://github.com/HamRadioDude/NanoVNA-DipStick/releases/download/lite-0.11/NanoVNA-H_DipStick-Lite-0.11.bin)
 
