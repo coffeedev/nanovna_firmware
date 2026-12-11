@@ -6,9 +6,9 @@
 2. Connect it to the Windows PC by USB.
 3. Open Command Prompt or PowerShell in the folder containing dfu-util.exe and NanoVNA-H4_DT-1.0X.bin.
 4. Download the dfu-util tool
-5. CHECK DFU DEVICE: dfu-util -l
-6. Expected device ID: 0483:df11 (**Will change for NanoVNA-H or other version**)
-7. BACK UP THE EXISTING 256 KB FLASH
+5. Check Dfu Device: dfu-util -l
+6. Expected device ID: 0483:df11 (**Will change for NanoVNA-H or other version, please verify**)
+7. Back Up The Existing 256 KB FLASH
 	- dfu-util -d 0483:df11 -a 0 -s 0x08000000:262144 -U h4-backup.bin
 	- This saves the existing flash contents to h4-backup.bin. Keep this backup somewhere safe.
 8. Keep h4-backup.bin in case you need to restore the previous firmware.
