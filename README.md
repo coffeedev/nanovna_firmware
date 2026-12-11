@@ -1,5 +1,17 @@
 # NanoVNA Firmware – Required Software
 
+## PREPARATION
+
+1. Put the NanoVNA-H4 into DFU mode.
+2. Connect it to the Windows PC by USB.
+3. Open Command Prompt or PowerShell in the folder containing dfu-util.exe and NanoVNA-H4_DT-1.0X.bin.
+4. Download the dfu-util tool
+5. CHECK DFU DEVICE: dfu-util -l
+6. Expected device ID: 0483:df11 (**Will change for NanoVNA-H or other version**)
+7. BACK UP THE EXISTING 256 KB FLASH
+	- dfu-util -d 0483:df11 -a 0 -s 0x08000000:262144 -U h4-backup.bin
+	- This saves the existing flash contents to h4-backup.bin. Keep this backup somewhere safe.
+
 ## 1. GitHub Repository for Batch Files
 
 - **Repository:** [nanovna_firmware](https://github.com/coffeedev/nanovna_firmware)
@@ -24,16 +36,18 @@ Download the appropriate firmware for your NanoVNA model:
 
 ## 4. DudeTested DipStick Firmware for NanoVNA-H4
 
-- **Firmware:** DudeTested DipStick DT-1.02
+- **Firmware:** [DudeTested DipStick DT-1.02](https://github.com/HamRadioDude/NanoVNA-DipStick/releases)
 - **Download:** [NanoVNA-H4_DT-1.02.bin](https://github.com/HamRadioDude/NanoVNA-DipStick/releases/download/DT-1.02/NanoVNA-H4_DT-1.02.bin)
 
 ## 5. DudeTested DipStick Firmware for NanoVNA-H
 
 ⚠️ **Warning:** This firmware is experimental. Use it at your own risk.
 
-- **Firmware:** DudeTested DipStick Lite 0.11
+- **Firmware:** [DudeTested DipStick Lite 0.11](
 - **Download:** [NanoVNA-H_DipStick-Lite-0.11.bin](https://github.com/HamRadioDude/NanoVNA-DipStick/releases/download/lite-0.11/NanoVNA-H_DipStick-Lite-0.11.bin)
 
 ---
+
+
 
 **Note:** Always ensure that you download the firmware corresponding to your exact NanoVNA hardware model.
